@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: esp32s3-deepseek-formula
+    runtime: docker
+    plan: free
+    region: singapore
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+    autoDeployTrigger: off
